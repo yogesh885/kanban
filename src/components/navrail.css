@@ -1,0 +1,33 @@
+.navrail {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 98dvh;
+    width: 50px;
+}
+
+.navrail .upper-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-content: center;
+}
+
+.navrail button.nav-icon {
+    outline: none;
+    border: none;
+    background-color: transparent;
+}
+
+.navrail button.nav-icon svg  { 
+    color: #ffffff;
+    width: 20px;
+    height: 20px;
+}
+.navrail button.nav-icon svg:hover  { 
+    scale: 1.5;
+    cursor: pointer;
+    transition: all;
+}
